@@ -1,4 +1,17 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(command -v chromium-cli)",
+      "Bash(npx --yes playwright --version)",
+      "Bash(command -v msedge)",
+      "PowerShell(Test-Path \"$env:ProgramFiles\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"; Test-Path \"${env:ProgramFiles\\(x86\\)}\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"; Test-Path \"$env:ProgramFiles\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\")",
+      "Bash(awk '{print $5}')",
+      "Bash(powershell -Command \"Stop-Process -Id 10364 -Force\")",
+      "Bash(powershell -Command \"Stop-Process -Id 17776 -Force\")",
+      "Bash(read pid *)",
+      "Bash(powershell -Command 'Stop-Process -Id __TRACKED_VAR__ -Force')"
+    ]
+  },
   "enabledPlugins": {
     "expo@claude-plugins-official": true
   }
